@@ -1,0 +1,842 @@
+{
+  "schemaVersion": "1.0.0",
+  "season": 2027,
+  "asOf": "2026-12-12",
+  "status": "announced_calendar_research_snapshot",
+  "eventCount": 24,
+  "countryCount": 22,
+  "sprintWeekendCount": 10,
+  "sessionTimesStatus": "tbc",
+  "preSeasonTesting": {
+    "location": "Bahrain",
+    "startDate": "2027-02-24",
+    "endDate": "2027-02-27",
+    "sourceRefs": [
+      "fia-calendar-2027",
+      "f1-calendar-2027"
+    ]
+  },
+  "sourceRefs": [
+    "fia-calendar-2027",
+    "f1-calendar-2027"
+  ],
+  "events": [
+    {
+      "round": 1,
+      "id": "bahrain",
+      "eventName": {
+        "en": "Bahrain Grand Prix",
+        "zh": "巴林大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Bahrain Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "bahrain",
+      "country": {
+        "en": "Bahrain",
+        "zh": "巴林",
+        "code": "BH"
+      },
+      "locality": {
+        "en": "Sakhir",
+        "zh": "萨基尔"
+      },
+      "weekendStartDate": "2027-03-12",
+      "grandPrixDate": "2027-03-14",
+      "localTimeZone": "Asia/Bahrain",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 2,
+      "id": "saudi-arabia",
+      "eventName": {
+        "en": "Saudi Arabian Grand Prix",
+        "zh": "沙特阿拉伯大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Saudi Arabian Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "saudi-arabia",
+      "country": {
+        "en": "Saudi Arabia",
+        "zh": "沙特阿拉伯",
+        "code": "SA"
+      },
+      "locality": {
+        "en": "Jeddah",
+        "zh": "吉达"
+      },
+      "weekendStartDate": "2027-03-19",
+      "grandPrixDate": "2027-03-21",
+      "localTimeZone": "Asia/Riyadh",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 3,
+      "id": "australia",
+      "eventName": {
+        "en": "Australian Grand Prix",
+        "zh": "澳大利亚大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Australian Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "australia",
+      "country": {
+        "en": "Australia",
+        "zh": "澳大利亚",
+        "code": "AU"
+      },
+      "locality": {
+        "en": "Melbourne",
+        "zh": "墨尔本"
+      },
+      "weekendStartDate": "2027-04-02",
+      "grandPrixDate": "2027-04-04",
+      "localTimeZone": "Australia/Melbourne",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 4,
+      "id": "japan",
+      "eventName": {
+        "en": "Japanese Grand Prix",
+        "zh": "日本大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Japanese Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "japan",
+      "country": {
+        "en": "Japan",
+        "zh": "日本",
+        "code": "JP"
+      },
+      "locality": {
+        "en": "Suzuka",
+        "zh": "铃鹿"
+      },
+      "weekendStartDate": "2027-04-09",
+      "grandPrixDate": "2027-04-11",
+      "localTimeZone": "Asia/Tokyo",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 5,
+      "id": "china",
+      "eventName": {
+        "en": "Chinese Grand Prix",
+        "zh": "中国大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Chinese Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "china",
+      "country": {
+        "en": "China",
+        "zh": "中国",
+        "code": "CN"
+      },
+      "locality": {
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "weekendStartDate": "2027-04-16",
+      "grandPrixDate": "2027-04-18",
+      "localTimeZone": "Asia/Shanghai",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 6,
+      "id": "miami",
+      "eventName": {
+        "en": "Miami Grand Prix",
+        "zh": "迈阿密大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Miami Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "miami",
+      "country": {
+        "en": "United States",
+        "zh": "美国",
+        "code": "US"
+      },
+      "locality": {
+        "en": "Miami",
+        "zh": "迈阿密"
+      },
+      "weekendStartDate": "2027-04-30",
+      "grandPrixDate": "2027-05-02",
+      "localTimeZone": "America/New_York",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 7,
+      "id": "canada",
+      "eventName": {
+        "en": "Canadian Grand Prix",
+        "zh": "加拿大大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Canadian Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "canada",
+      "country": {
+        "en": "Canada",
+        "zh": "加拿大",
+        "code": "CA"
+      },
+      "locality": {
+        "en": "Montréal",
+        "zh": "蒙特利尔"
+      },
+      "weekendStartDate": "2027-05-21",
+      "grandPrixDate": "2027-05-23",
+      "localTimeZone": "America/Toronto",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 8,
+      "id": "monaco",
+      "eventName": {
+        "en": "Monaco Grand Prix",
+        "zh": "摩纳哥大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Monaco Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "monaco",
+      "country": {
+        "en": "Monaco",
+        "zh": "摩纳哥",
+        "code": "MC"
+      },
+      "locality": {
+        "en": "Monte Carlo",
+        "zh": "蒙特卡洛"
+      },
+      "weekendStartDate": "2027-06-04",
+      "grandPrixDate": "2027-06-06",
+      "localTimeZone": "Europe/Monaco",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 9,
+      "id": "portugal",
+      "eventName": {
+        "en": "Portuguese Grand Prix",
+        "zh": "葡萄牙大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Portuguese Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "portugal",
+      "country": {
+        "en": "Portugal",
+        "zh": "葡萄牙",
+        "code": "PT"
+      },
+      "locality": {
+        "en": "Portimão",
+        "zh": "波尔蒂芒"
+      },
+      "weekendStartDate": "2027-06-18",
+      "grandPrixDate": "2027-06-20",
+      "localTimeZone": "Europe/Lisbon",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 10,
+      "id": "great-britain",
+      "eventName": {
+        "en": "British Grand Prix",
+        "zh": "英国大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 British Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "great-britain",
+      "country": {
+        "en": "United Kingdom",
+        "zh": "英国",
+        "code": "GB"
+      },
+      "locality": {
+        "en": "Silverstone",
+        "zh": "银石"
+      },
+      "weekendStartDate": "2027-07-02",
+      "grandPrixDate": "2027-07-04",
+      "localTimeZone": "Europe/London",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 11,
+      "id": "austria",
+      "eventName": {
+        "en": "Austrian Grand Prix",
+        "zh": "奥地利大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Austrian Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "austria",
+      "country": {
+        "en": "Austria",
+        "zh": "奥地利",
+        "code": "AT"
+      },
+      "locality": {
+        "en": "Spielberg",
+        "zh": "施皮尔贝格"
+      },
+      "weekendStartDate": "2027-07-09",
+      "grandPrixDate": "2027-07-11",
+      "localTimeZone": "Europe/Vienna",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 12,
+      "id": "belgium",
+      "eventName": {
+        "en": "Belgian Grand Prix",
+        "zh": "比利时大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Belgian Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "belgium",
+      "country": {
+        "en": "Belgium",
+        "zh": "比利时",
+        "code": "BE"
+      },
+      "locality": {
+        "en": "Spa-Francorchamps",
+        "zh": "斯帕-弗朗科尔尚"
+      },
+      "weekendStartDate": "2027-07-23",
+      "grandPrixDate": "2027-07-25",
+      "localTimeZone": "Europe/Brussels",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 13,
+      "id": "hungary",
+      "eventName": {
+        "en": "Hungarian Grand Prix",
+        "zh": "匈牙利大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Hungarian Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "hungary",
+      "country": {
+        "en": "Hungary",
+        "zh": "匈牙利",
+        "code": "HU"
+      },
+      "locality": {
+        "en": "Budapest",
+        "zh": "布达佩斯"
+      },
+      "weekendStartDate": "2027-07-30",
+      "grandPrixDate": "2027-08-01",
+      "localTimeZone": "Europe/Budapest",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 14,
+      "id": "italy",
+      "eventName": {
+        "en": "Italian Grand Prix",
+        "zh": "意大利大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Italian Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "italy",
+      "country": {
+        "en": "Italy",
+        "zh": "意大利",
+        "code": "IT"
+      },
+      "locality": {
+        "en": "Monza",
+        "zh": "蒙扎"
+      },
+      "weekendStartDate": "2027-09-03",
+      "grandPrixDate": "2027-09-05",
+      "localTimeZone": "Europe/Rome",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 15,
+      "id": "spain",
+      "eventName": {
+        "en": "Spanish Grand Prix",
+        "zh": "西班牙大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Spanish Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "spain",
+      "country": {
+        "en": "Spain",
+        "zh": "西班牙",
+        "code": "ES"
+      },
+      "locality": {
+        "en": "Madrid",
+        "zh": "马德里"
+      },
+      "weekendStartDate": "2027-09-10",
+      "grandPrixDate": "2027-09-12",
+      "localTimeZone": "Europe/Madrid",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 16,
+      "id": "azerbaijan",
+      "eventName": {
+        "en": "Azerbaijan Grand Prix",
+        "zh": "阿塞拜疆大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Azerbaijan Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "azerbaijan",
+      "country": {
+        "en": "Azerbaijan",
+        "zh": "阿塞拜疆",
+        "code": "AZ"
+      },
+      "locality": {
+        "en": "Baku",
+        "zh": "巴库"
+      },
+      "weekendStartDate": "2027-09-24",
+      "grandPrixDate": "2027-09-26",
+      "localTimeZone": "Asia/Baku",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 17,
+      "id": "turkiye",
+      "eventName": {
+        "en": "Turkish Grand Prix",
+        "zh": "土耳其大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Turkish Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "turkiye",
+      "country": {
+        "en": "Türkiye",
+        "zh": "土耳其",
+        "code": "TR"
+      },
+      "locality": {
+        "en": "Istanbul",
+        "zh": "伊斯坦布尔"
+      },
+      "weekendStartDate": "2027-10-01",
+      "grandPrixDate": "2027-10-03",
+      "localTimeZone": "Europe/Istanbul",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "subject_to_fia_homologation",
+      "subjectToFiaHomologation": true,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027",
+        "f1-turkiye-homologation"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 18,
+      "id": "singapore",
+      "eventName": {
+        "en": "Singapore Grand Prix",
+        "zh": "新加坡大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Singapore Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "singapore",
+      "country": {
+        "en": "Singapore",
+        "zh": "新加坡",
+        "code": "SG"
+      },
+      "locality": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "weekendStartDate": "2027-10-08",
+      "grandPrixDate": "2027-10-10",
+      "localTimeZone": "Asia/Singapore",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 19,
+      "id": "united-states",
+      "eventName": {
+        "en": "United States Grand Prix",
+        "zh": "美国大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 United States Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "united-states",
+      "country": {
+        "en": "United States",
+        "zh": "美国",
+        "code": "US"
+      },
+      "locality": {
+        "en": "Austin",
+        "zh": "奥斯汀"
+      },
+      "weekendStartDate": "2027-10-22",
+      "grandPrixDate": "2027-10-24",
+      "localTimeZone": "America/Chicago",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 20,
+      "id": "mexico",
+      "eventName": {
+        "en": "Mexico City Grand Prix",
+        "zh": "墨西哥城大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Mexico City Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "mexico",
+      "country": {
+        "en": "Mexico",
+        "zh": "墨西哥",
+        "code": "MX"
+      },
+      "locality": {
+        "en": "Mexico City",
+        "zh": "墨西哥城"
+      },
+      "weekendStartDate": "2027-10-29",
+      "grandPrixDate": "2027-10-31",
+      "localTimeZone": "America/Mexico_City",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 21,
+      "id": "sao-paulo",
+      "eventName": {
+        "en": "São Paulo Grand Prix",
+        "zh": "圣保罗大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 São Paulo Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "sao-paulo",
+      "country": {
+        "en": "Brazil",
+        "zh": "巴西",
+        "code": "BR"
+      },
+      "locality": {
+        "en": "São Paulo",
+        "zh": "圣保罗"
+      },
+      "weekendStartDate": "2027-11-05",
+      "grandPrixDate": "2027-11-07",
+      "localTimeZone": "America/Sao_Paulo",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 22,
+      "id": "las-vegas",
+      "eventName": {
+        "en": "Las Vegas Grand Prix",
+        "zh": "拉斯维加斯大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Las Vegas Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "las-vegas",
+      "country": {
+        "en": "United States",
+        "zh": "美国",
+        "code": "US"
+      },
+      "locality": {
+        "en": "Las Vegas",
+        "zh": "拉斯维加斯"
+      },
+      "weekendStartDate": "2027-11-18",
+      "grandPrixDate": "2027-11-20",
+      "localTimeZone": "America/Los_Angeles",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": false,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 23,
+      "id": "qatar",
+      "eventName": {
+        "en": "Qatar Grand Prix",
+        "zh": "卡塔尔大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Qatar Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "qatar",
+      "country": {
+        "en": "Qatar",
+        "zh": "卡塔尔",
+        "code": "QA"
+      },
+      "locality": {
+        "en": "Lusail",
+        "zh": "卢赛尔"
+      },
+      "weekendStartDate": "2027-12-03",
+      "grandPrixDate": "2027-12-05",
+      "localTimeZone": "Asia/Qatar",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    },
+    {
+      "round": 24,
+      "id": "abu-dhabi",
+      "eventName": {
+        "en": "Abu Dhabi Grand Prix",
+        "zh": "阿布扎比大奖赛"
+      },
+      "displayEventTitle": "2027 FIA Formula 1 Abu Dhabi Grand Prix",
+      "titleType": "neutral_unsponsored_research_label",
+      "circuitId": "abu-dhabi",
+      "country": {
+        "en": "United Arab Emirates",
+        "zh": "阿拉伯联合酋长国",
+        "code": "AE"
+      },
+      "locality": {
+        "en": "Abu Dhabi",
+        "zh": "阿布扎比"
+      },
+      "weekendStartDate": "2027-12-10",
+      "grandPrixDate": "2027-12-12",
+      "localTimeZone": "Asia/Dubai",
+      "datePrecision": "calendar_weekend_dates_only",
+      "sessionTimesStatus": "tbc",
+      "sessions": [],
+      "sprintWeekend": true,
+      "status": "scheduled",
+      "subjectToFiaHomologation": false,
+      "sourceRefs": [
+        "fia-calendar-2027",
+        "f1-calendar-2027"
+      ],
+      "asOf": "2026-12-12"
+    }
+  ]
+}

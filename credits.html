@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0d10" />
+  <meta name="description" content="F1 2027 全球赛历三维可视化的第三方数据、素材、作者署名与许可说明。" />
+  <title>署名与许可 · F1 2027 全球赛历可视化</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0b0d10; --panel: #11151a; --text: #f2f0e9; --muted: #b4b5b2; --quiet: #8f959c; --line: #2b3036; --accent: #f3d45c; }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body { margin: 0; min-width: 320px; background: radial-gradient(circle at 85% 0%, #20230f 0, transparent 32rem), var(--bg); color: var(--text); font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; font-size: 16px; line-height: 1.7; }
+    a { color: var(--accent); text-underline-offset: 0.2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(920px, calc(100% - 40px)); margin: 0 auto; padding: 36px 0 64px; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+    .brand { color: var(--text); font-family: ui-monospace, "Cascadia Mono", monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-decoration: none; }
+    .back { min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; }
+    header.hero { padding: 56px 0 32px; }
+    .eyebrow { margin: 0 0 12px; color: var(--accent); font-family: ui-monospace, "Cascadia Mono", monospace; font-size: 12px; letter-spacing: 0.14em; }
+    h1 { max-width: 18ch; margin: 0; font-size: clamp(34px, 6vw, 62px); line-height: 1.12; letter-spacing: -0.035em; }
+    .intro { max-width: 70ch; margin: 24px 0 0; color: var(--muted); }
+    .notice { margin: 24px 0 36px; padding: 18px 20px; border: 1px solid #625827; background: #1b1a10; color: var(--text); }
+    .notice strong { color: var(--accent); }
+    main { display: grid; gap: 18px; }
+    article { padding: 26px 28px; border: 1px solid var(--line); background: color-mix(in srgb, var(--panel) 94%, transparent); }
+    h2 { margin: 0 0 12px; font-size: 22px; line-height: 1.35; }
+    h3 { margin: 22px 0 6px; font-size: 15px; color: var(--text); }
+    p { max-width: 72ch; margin: 8px 0; color: var(--muted); }
+    ul { max-width: 72ch; margin: 10px 0; padding-left: 1.25rem; color: var(--muted); }
+    li + li { margin-top: 6px; }
+    .tag { display: inline-block; margin-bottom: 10px; color: var(--accent); font-family: ui-monospace, "Cascadia Mono", monospace; font-size: 11px; letter-spacing: 0.08em; }
+    code { padding: 0.12em 0.35em; border: 1px solid var(--line); background: #0b0e12; color: var(--text); font-family: ui-monospace, "Cascadia Mono", monospace; font-size: 0.9em; overflow-wrap: anywhere; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 16px; }
+    .links a { min-height: 44px; display: inline-flex; align-items: center; font-size: 14px; }
+    footer { margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--quiet); font-size: 13px; }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 28px, 920px); padding-top: 20px; }
+      .topbar { align-items: flex-start; flex-direction: column; gap: 8px; }
+      header.hero { padding-top: 36px; }
+      article { padding: 22px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar" aria-label="署名页导航">
+      <a class="brand" href="./">F1 / 2027 · GLOBAL SEASON EXPLORER</a>
+      <a class="back" href="./">← 返回三维赛历</a>
+    </nav>
+
+    <header class="hero">
+      <p class="eyebrow">CREDITS / LICENSES / SOURCES</p>
+      <h1>数据、素材与许可</h1>
+      <p class="intro">本站是非官方 F1 2027 赛历数据可视化。以下署名页与随站发布的许可文件共同记录第三方作者、原始来源、使用范围和本项目所做的修改。</p>
+    </header>
+
+    <aside class="notice">
+      <strong>公开托管时请保留：</strong>本页 <code>credits.html</code>、<a href="./CREDITS.md">CREDITS.md</a> 和整个 <code>licenses/</code> 目录。Jolpica 历史数据仅限非商业使用；公开访问不等于授予商业使用权。
+    </aside>
+
+    <main>
+      <article id="jolpica">
+        <span class="tag">HISTORICAL RESULTS / CC BY-NC-SA 4.0</span>
+        <h2>Jolpica F1 历史冠军数据</h2>
+        <p><strong>作者／发布者：</strong>Jolpica 及其贡献者。</p>
+        <p><strong>原始作品：</strong>Jolpica F1 API 提供的历史正赛冠军数据。</p>
+        <p><strong>本站使用：</strong>按赛道身份归集并展示历史冠军，本地整理结果为 <a href="./data/history/winners-by-circuit.json"><code>data/history/winners-by-circuit.json</code></a>。</p>
+        <h3>修改与再利用说明</h3>
+        <ul>
+          <li>本项目将按 <code>circuitId</code> 获取的数据整理为按赛道归集的本地 JSON，并在中文可视化界面中展示。</li>
+          <li>上述整理形成的历史数据文件继续按 <strong>CC BY-NC-SA 4.0</strong> 提供：必须保留署名，仅限非商业用途，改编内容须以相同方式共享。</li>
+          <li>上游数据按原样提供，准确性不作保证；不暗示 Jolpica 对本站背书。完整免责声明见许可文本第 5 节。</li>
+        </ul>
+        <div class="links">
+          <a href="https://github.com/jolpica/jolpica-f1" target="_blank" rel="noreferrer">访问原始项目 ↗</a>
+          <a href="./licenses/jolpica-TERMS.md">查看上游使用条款</a>
+          <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noreferrer">查看许可摘要 ↗</a>
+          <a href="./licenses/CC-BY-NC-SA-4.0.txt">查看完整许可文本</a>
+        </div>
+      </article>
+
+      <article id="circuits">
+        <span class="tag">CIRCUITS / MIT</span>
+        <h2>赛道中心线与举办地坐标</h2>
+        <p><strong>作者：</strong>Tomislav Bacinger and contributors。</p>
+        <p><strong>原始作品：</strong><code>bacinger/f1-circuits</code>。</p>
+        <p><strong>本站使用：</strong>赛道中心线、举办地经纬度以及上游赛道属性；结合项目分站标识整理为本地 GeoJSON。个别当前布局数据经过项目研究校正，赛道视觉宽度不代表实测路宽，也不构成 FIA 2027 认证测绘。</p>
+        <p><strong>许可：</strong>MIT。上游版权通知与完整许可文本随站保留。</p>
+        <div class="links">
+          <a href="https://github.com/bacinger/f1-circuits" target="_blank" rel="noreferrer">访问原始项目 ↗</a>
+          <a href="./licenses/f1-circuits-LICENSE.md">查看 MIT 许可与版权通知</a>
+          <a href="./data/geo/f1-2027-circuits.geojson">查看本站整理数据</a>
+        </div>
+      </article>
+
+      <article id="nasa">
+        <span class="tag">EARTH TEXTURE / NASA VISIBLE EARTH</span>
+        <h2>NASA Blue Marble 地球纹理</h2>
+        <p><strong>来源：</strong>NASA Visible Earth — Blue Marble；网页使用的桌面文件来自 three-globe 示例镜像。</p>
+        <p><strong>修改：</strong>移动版纹理由该图像等比例缩小并压缩，桌面版与移动版均随本站本地加载。</p>
+        <p><strong>致谢与边界：</strong>明确承认 NASA 为素材来源，并遵循 NASA 图片与媒体使用规则；本站不暗示 NASA 背书。</p>
+        <div class="links">
+          <a href="https://visibleearth.nasa.gov/collection/1484/blue-marble" target="_blank" rel="noreferrer">NASA 原始来源 ↗</a>
+          <a href="https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg" target="_blank" rel="noreferrer">使用的示例镜像 ↗</a>
+          <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" target="_blank" rel="noreferrer">NASA 媒体使用规则 ↗</a>
+        </div>
+      </article>
+
+      <article id="natural-earth">
+        <span class="tag">WORLD MAP / PUBLIC DOMAIN</span>
+        <h2>Natural Earth 世界地图数据</h2>
+        <p><strong>本站使用：</strong><code>world-atlas</code> 的 <code>countries-110m.json</code>，底层数据为 Natural Earth，用于世界陆块和国界描边。</p>
+        <p><strong>许可：</strong>Natural Earth 的栅格与矢量地图数据属于 Public domain。官方说明无需许可，也不要求署名；本站仍主动保留以下致谢：</p>
+        <p><strong>Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.</strong></p>
+        <div class="links">
+          <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noreferrer">Natural Earth 使用条款 ↗</a>
+          <a href="./licenses/natural-earth-terms.md">查看随站说明</a>
+        </div>
+      </article>
+
+      <article id="calendar">
+        <span class="tag">CALENDAR FACTS / SOURCE REFERENCES</span>
+        <h2>FIA 与 Formula 1 赛历事实</h2>
+        <p>分站、日期、冲刺周末和认证注记等事实来自 FIA 与 Formula 1 官方页面。本站仅提取事实数据，不复制官方网页设计或图片，不使用 F1／FIA 标志，也不暗示官方认可。</p>
+        <p>逐条来源 URL、发布者和使用范围随 <a href="./data/sources-registry.json"><code>data/sources-registry.json</code></a> 发布，也可在主站“数据与来源”弹层查看。</p>
+      </article>
+
+      <article id="software">
+        <span class="tag">OPEN SOURCE SOFTWARE</span>
+        <h2>主要开源组件</h2>
+        <ul>
+          <li>React：MIT</li>
+          <li>Three.js、React Three Fiber、Drei、three-globe：MIT</li>
+          <li>topojson-client：ISC</li>
+          <li>Lucide 图标：ISC</li>
+        </ul>
+        <p>完整依赖清单及版本见原开发项目的 <code>app/package.json</code> 与 <code>app/package-lock.json</code>；各软件包的版权与许可文本以其 npm 包和上游仓库为准。</p>
+      </article>
+    </main>
+
+    <footer>
+      <p>许可材料核验日期：2026-12-26。若替换或新增第三方数据与素材，请同步更新本页、<code>CREDITS.md</code> 和 <code>licenses/</code>。本页是发布材料的归属说明，不构成法律意见。</p>
+    </footer>
+  </div>
+</body>
+</html>

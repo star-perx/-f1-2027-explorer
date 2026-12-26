@@ -1,0 +1,239 @@
+{
+  "schemaVersion": "1.0.0",
+  "accessedAt": "2026-12-12",
+  "sourceTiers": {
+    "official": "FIA、Formula 1 或 Kimi 官方发布",
+    "community": "开放社区数据；可追溯但并非官方认证",
+    "documentation": "技术官方文档",
+    "methodology": "本项目推导或人工复核记录，不是外部事实来源"
+  },
+  "sources": [
+    {
+      "id": "fia-calendar-2027",
+      "tier": "official",
+      "title": "2027 FIA Formula One World Championship calendar announced",
+      "url": "https://www.fia.com/news/2027-fia-formula-one-world-championship-calendar-announced",
+      "publisher": "FIA",
+      "usedFor": "24 站、22 国、10 个冲刺周末、季前测试和赛历叙事",
+      "license": "事实数据提取；原文及图片版权归原权利人，不整篇再发布",
+      "localCopy": null
+    },
+    {
+      "id": "f1-calendar-2027",
+      "tier": "official",
+      "title": "F1 Racing 2027",
+      "url": "https://www.formula1.com/en/racing/2027",
+      "publisher": "Formula 1",
+      "usedFor": "各站周末日期、正赛日期、TBC 时间和土耳其认证注记",
+      "license": "事实数据提取；不复制官方网页设计与图片",
+      "localCopy": null
+    },
+    {
+      "id": "f1-calendar-announcement-2027",
+      "tier": "official",
+      "title": "Formula 1 reveals calendar for 2027 season with 10 Sprint events",
+      "url": "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4",
+      "publisher": "Formula 1",
+      "usedFor": "冲刺周末、赛季结构交叉核对",
+      "license": "事实数据提取；版权归 Formula 1",
+      "localCopy": null
+    },
+    {
+      "id": "f1-turkiye-homologation",
+      "tier": "official",
+      "title": "Turkish Grand Prix 2027",
+      "url": "https://www.formula1.com/en/racing/2027/turkey",
+      "publisher": "Formula 1",
+      "usedFor": "土耳其站日期和 TBC；homologation 注记同时按官方总赛历图核对",
+      "license": "事实数据提取；版权归 Formula 1",
+      "localCopy": null
+    },
+    {
+      "id": "fia-2027-sporting-regulations-issue-01",
+      "tier": "official",
+      "title": "2027 Formula 1 Sporting Regulations, Issue 01, 19 October 2026",
+      "url": "https://www.fia.com/regulation/category/110",
+      "documentLocator": "FIA Formula 1 regulations category; downloaded file is the exact Issue 01 PDF retrieved in the research pass",
+      "publisher": "FIA",
+      "usedFor": "超过 290 km／摩纳哥超过 260 km 的规则依据和圈数推导",
+      "license": "FIA 文档，供研究引用；不假设开放许可",
+      "localCopy": "research/sources/fia-2027-sporting-regulations-issue-01.pdf"
+    },
+    {
+      "id": "bacinger-f1-circuits",
+      "tier": "community",
+      "title": "bacinger/f1-circuits",
+      "url": "https://github.com/bacinger/f1-circuits",
+      "publisher": "Tomislav Bacinger and contributors",
+      "usedFor": "24 条赛道中心线、opened、firstgp、上游长度和海拔",
+      "license": "MIT；保留版权和许可文本",
+      "localCopy": "research/sources/f1-circuits-upstream.geojson; research/sources/f1-circuits-LICENSE.md"
+    },
+    {
+      "id": "bacinger-f1-locations",
+      "tier": "community",
+      "title": "f1-locations.json in bacinger/f1-circuits",
+      "url": "https://raw.githubusercontent.com/bacinger/f1-circuits/master/f1-locations.json",
+      "publisher": "Tomislav Bacinger and contributors",
+      "usedFor": "地球标记经纬度，坐标顺序 longitude/latitude",
+      "license": "随上游项目 MIT 条款归档",
+      "localCopy": "research/sources/f1-locations-upstream.json"
+    },
+    {
+      "id": "f1-jeddah-circuit-guide",
+      "tier": "official",
+      "title": "Saudi Arabian Grand Prix 2025 — circuit facts",
+      "url": "https://www.formula1.com/en/racing/2025/saudi-arabia",
+      "publisher": "Formula 1",
+      "usedFor": "6.174 km、27 弯的当前布局校正；仍需在 2027 临近时复核",
+      "license": "事实数据提取",
+      "localCopy": null
+    },
+    {
+      "id": "f1-madring-circuit-guide",
+      "tier": "official",
+      "title": "CIRCUIT GUIDE: Everything you need to know about the Madring",
+      "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-madring.NF7Mh3iag3w9GUPlihwJA",
+      "publisher": "Formula 1",
+      "publishedAt": "2026-09-10",
+      "usedFor": "5.414 km、22 弯；另一篇 2026-09-09 官方图集出现 5.416 km，发布前需再核对",
+      "license": "事实数据提取",
+      "localCopy": null
+    },
+    {
+      "id": "f1-marina-bay-circuit-guide",
+      "tier": "official",
+      "title": "CIRCUIT GUIDE: Everything you need to know about the Marina Bay Street Circuit",
+      "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-marina-bay-street-circuit.3d9yfiqIKoQhcMnRLESWbz",
+      "publisher": "Formula 1",
+      "publishedAt": "2026-10-07",
+      "usedFor": "4.927 km、19 弯；62 圈仅为 2026 数据，不复制到 2027",
+      "license": "事实数据提取",
+      "localCopy": null
+    },
+    {
+      "id": "f1-cota-circuit-guide",
+      "tier": "official",
+      "title": "Everything to know about the Circuit of The Americas",
+      "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-circuit-of-the-americas.3OjhBbugiQRmN4FnlpBtBc",
+      "publisher": "Formula 1",
+      "publishedAt": "2026-10-22",
+      "usedFor": "5.513 km、20 弯",
+      "license": "事实数据提取",
+      "localCopy": null
+    },
+    {
+      "id": "f1-lusail-circuit-guide",
+      "tier": "official",
+      "title": "Everything you need to know about the Lusail International Circuit",
+      "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-lusail-international-circuit.5QWk6JkgFRrObe3OR2mROI",
+      "publisher": "Formula 1",
+      "publishedAt": "2026-11-26",
+      "usedFor": "5.419 km、16 弯",
+      "license": "事实数据提取",
+      "localCopy": null
+    },
+    {
+      "id": "research-manual-current-layout-review",
+      "tier": "methodology",
+      "title": "Current-layout manual research review",
+      "url": null,
+      "usedFor": "区分上游旧值与本轮校正值；不能替代逐站官方 2027 核验",
+      "license": "项目内部记录",
+      "localCopy": "scripts/prepare_data.py; research/README.md"
+    },
+    {
+      "id": "jolpica-api",
+      "tier": "community",
+      "title": "Jolpica F1 API documentation and Terms of Use",
+      "url": "https://github.com/jolpica/jolpica-f1/blob/main/docs/README.md",
+      "termsUrl": "https://github.com/jolpica/jolpica-f1/blob/main/TERMS.md",
+      "publisher": "Jolpica",
+      "usedFor": "按 circuitId 获取历史正赛冠军",
+      "license": "数据 CC BY-NC-SA 4.0；仅非商业使用，署名并相同方式共享；API 软件许可不等于数据许可",
+      "localCopy": "research/sources/jolpica-TERMS.md; research/sources/jolpica/; data/history/winners-by-circuit.json"
+    },
+    {
+      "id": "openf1",
+      "tier": "community",
+      "title": "OpenF1 API",
+      "url": "https://openf1.org/",
+      "documentationUrl": "https://openf1.org/docs/",
+      "publisher": "OpenF1",
+      "usedFor": "2023 起计时、位置、天气等后期扩展候选，不进入首版核心依赖",
+      "license": "教育、研究、个人学习及非商业粉丝用途；其他用途联系授权；免费层 3 req/s、30 req/min，实时数据另有规则",
+      "localCopy": null
+    },
+    {
+      "id": "nasa-blue-marble",
+      "tier": "official",
+      "title": "NASA Visible Earth — Blue Marble",
+      "url": "https://visibleearth.nasa.gov/collection/1484/blue-marble",
+      "downloadMirror": "https://unpkg.com/three-globe/example/img/earth-blue-marble.jpg",
+      "usagePolicy": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "publisher": "NASA",
+      "usedFor": "地球表面的真实海陆、冰盖与云层纹理；桌面 4096×2048，移动版缩放至 1350×675",
+      "license": "明确承认 NASA 来源；遵循 NASA 媒体使用规则，不暗示 NASA 背书",
+      "localCopy": "app/public/assets/earth/blue-marble-4096.jpg; app/public/assets/earth/blue-marble-1350.jpg"
+    },
+    {
+      "id": "natural-earth-terms",
+      "tier": "community",
+      "title": "Natural Earth Terms of Use",
+      "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "publisher": "Natural Earth",
+      "usedFor": "地球／世界地图矢量与栅格底图候选",
+      "license": "Public domain；无需许可，建议署名 Made with Natural Earth",
+      "localCopy": null
+    },
+    {
+      "id": "tumftm-racetrack-database",
+      "tier": "community",
+      "title": "TUMFTM/racetrack-database",
+      "url": "https://github.com/TUMFTM/racetrack-database",
+      "licenseUrl": "https://raw.githubusercontent.com/TUMFTM/racetrack-database/master/LICENSE",
+      "publisher": "Technical University of Munich, Chair of Automotive Technology",
+      "usedFor": "约 20 条赛道的局部米制中心线、左右宽度与最小曲率赛车线候选",
+      "license": "仓库 LICENSE 为 LGPL-3.0；数据适用边界须法务／发布前复核，不默认等同 MIT",
+      "localCopy": null
+    },
+    {
+      "id": "r3f-performance",
+      "tier": "documentation",
+      "title": "React Three Fiber — Scaling Performance",
+      "url": "https://r3f.docs.pmnd.rs/advanced/scaling-performance",
+      "usedFor": "按需渲染、几何与材质复用、实例化、LOD、自适应 DPR",
+      "license": "技术参考；实现时固定并记录依赖版本",
+      "localCopy": null
+    },
+    {
+      "id": "threejs-raycaster",
+      "tier": "documentation",
+      "title": "Three.js Raycaster",
+      "url": "https://threejs.org/docs/pages/Raycaster.html",
+      "usedFor": "举办地标记和赛道热点拾取",
+      "license": "技术参考",
+      "localCopy": null
+    },
+    {
+      "id": "kimi-build-overview",
+      "tier": "official",
+      "title": "Kimi Build Feature Overview",
+      "url": "https://www.kimi.com/en/help/websites/websites-overview",
+      "publisher": "Kimi",
+      "usedFor": "预览、Publish、分享、版本恢复、代码导出和 ok.kimi.link",
+      "license": "官方产品文档",
+      "localCopy": null
+    },
+    {
+      "id": "kimi-build-faq",
+      "tier": "official",
+      "title": "Kimi Build FAQ",
+      "url": "https://www.kimi.com/en/help/websites/websites-faq",
+      "publisher": "Kimi",
+      "usedFor": "Unpublish、链接有效性、token/credits 影响因素与导出问题",
+      "license": "官方产品文档",
+      "localCopy": null
+    }
+  ]
+}

@@ -1,0 +1,1401 @@
+{
+  "schemaVersion": "1.0.0",
+  "season": 2027,
+  "asOf": "2026-12-12",
+  "circuitCount": 24,
+  "importantNotice": "Research snapshot, not FIA homologation data. Separate official, community, derived and pending values are identified per field.",
+  "circuits": [
+    {
+      "id": "bahrain",
+      "calendarRound2027": 1,
+      "name": {
+        "en": "Bahrain International Circuit",
+        "zh": "巴林国际赛道"
+      },
+      "locality": {
+        "en": "Sakhir",
+        "zh": "萨基尔"
+      },
+      "country": {
+        "en": "Bahrain",
+        "zh": "巴林",
+        "code": "BH"
+      },
+      "location": {
+        "longitude": 50.512,
+        "latitude": 26.031,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Bahrain",
+      "type": "permanent",
+      "lengthKm": 5.412,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 15,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2002,
+      "firstGrandPrix": 2004,
+      "firstWorldChampionshipGp": 2004,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": -16,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "bh-2002",
+      "jolpicaCircuitId": "bahrain",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 54,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.412) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "saudi-arabia",
+      "calendarRound2027": 2,
+      "name": {
+        "en": "Jeddah Corniche Circuit",
+        "zh": "吉达滨海赛道"
+      },
+      "locality": {
+        "en": "Jeddah",
+        "zh": "吉达"
+      },
+      "country": {
+        "en": "Saudi Arabia",
+        "zh": "沙特阿拉伯",
+        "code": "SA"
+      },
+      "location": {
+        "longitude": 39.104,
+        "latitude": 21.632,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Riyadh",
+      "type": "street",
+      "lengthKm": 6.174,
+      "lengthVerification": "verified_against_f1_circuit_guide",
+      "lengthSourceRefs": [
+        "f1-jeddah-circuit-guide"
+      ],
+      "turnCount": 27,
+      "turnCountVerification": "verified_against_f1_circuit_guide",
+      "opened": 2021,
+      "firstGrandPrix": 2021,
+      "firstWorldChampionshipGp": 2021,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 12,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "sa-2021",
+      "jolpicaCircuitId": "jeddah",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 47,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 6.174) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": false,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "australia",
+      "calendarRound2027": 3,
+      "name": {
+        "en": "Albert Park Circuit",
+        "zh": "阿尔伯特公园赛道"
+      },
+      "locality": {
+        "en": "Melbourne",
+        "zh": "墨尔本"
+      },
+      "country": {
+        "en": "Australia",
+        "zh": "澳大利亚",
+        "code": "AU"
+      },
+      "location": {
+        "longitude": 144.97,
+        "latitude": -37.846,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Australia/Melbourne",
+      "type": "semi-permanent",
+      "lengthKm": 5.278,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 14,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1953,
+      "firstGrandPrix": 1996,
+      "firstWorldChampionshipGp": 1996,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 10,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "au-1953",
+      "jolpicaCircuitId": "albert_park",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 55,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.278) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "japan",
+      "calendarRound2027": 4,
+      "name": {
+        "en": "Suzuka International Racing Course",
+        "zh": "铃鹿国际赛车场"
+      },
+      "locality": {
+        "en": "Suzuka",
+        "zh": "铃鹿"
+      },
+      "country": {
+        "en": "Japan",
+        "zh": "日本",
+        "code": "JP"
+      },
+      "location": {
+        "longitude": 136.534,
+        "latitude": 34.844,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Tokyo",
+      "type": "permanent",
+      "lengthKm": 5.807,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 17,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1962,
+      "firstGrandPrix": 1987,
+      "firstWorldChampionshipGp": 1987,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 60,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "jp-1962",
+      "jolpicaCircuitId": "suzuka",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 50,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.807) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "china",
+      "calendarRound2027": 5,
+      "name": {
+        "en": "Shanghai International Circuit",
+        "zh": "上海国际赛车场"
+      },
+      "locality": {
+        "en": "Shanghai",
+        "zh": "上海"
+      },
+      "country": {
+        "en": "China",
+        "zh": "中国",
+        "code": "CN"
+      },
+      "location": {
+        "longitude": 121.221,
+        "latitude": 31.34,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Shanghai",
+      "type": "permanent",
+      "lengthKm": 5.451,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 16,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2004,
+      "firstGrandPrix": 2004,
+      "firstWorldChampionshipGp": 2004,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 14,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "cn-2004",
+      "jolpicaCircuitId": "shanghai",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 54,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.451) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "miami",
+      "calendarRound2027": 6,
+      "name": {
+        "en": "Miami International Autodrome",
+        "zh": "迈阿密国际赛车场"
+      },
+      "locality": {
+        "en": "Miami",
+        "zh": "迈阿密"
+      },
+      "country": {
+        "en": "United States",
+        "zh": "美国",
+        "code": "US"
+      },
+      "location": {
+        "longitude": -80.239,
+        "latitude": 25.958,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "America/New_York",
+      "type": "semi-permanent",
+      "lengthKm": 5.412,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 19,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2022,
+      "firstGrandPrix": 2022,
+      "firstWorldChampionshipGp": 2022,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 1,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "us-2022",
+      "jolpicaCircuitId": "miami",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 54,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.412) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "canada",
+      "calendarRound2027": 7,
+      "name": {
+        "en": "Circuit Gilles-Villeneuve",
+        "zh": "吉尔·维伦纽夫赛道"
+      },
+      "locality": {
+        "en": "Montréal",
+        "zh": "蒙特利尔"
+      },
+      "country": {
+        "en": "Canada",
+        "zh": "加拿大",
+        "code": "CA"
+      },
+      "location": {
+        "longitude": -73.525,
+        "latitude": 45.506,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "America/Toronto",
+      "type": "semi-permanent",
+      "lengthKm": 4.361,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 14,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1978,
+      "firstGrandPrix": 1978,
+      "firstWorldChampionshipGp": 1978,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 13,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "ca-1978",
+      "jolpicaCircuitId": "villeneuve",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 67,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 4.361) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "monaco",
+      "calendarRound2027": 8,
+      "name": {
+        "en": "Circuit de Monaco",
+        "zh": "摩纳哥赛道"
+      },
+      "locality": {
+        "en": "Monte Carlo",
+        "zh": "蒙特卡洛"
+      },
+      "country": {
+        "en": "Monaco",
+        "zh": "摩纳哥",
+        "code": "MC"
+      },
+      "location": {
+        "longitude": 7.429,
+        "latitude": 43.737,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Monaco",
+      "type": "street",
+      "lengthKm": 3.337,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 19,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1929,
+      "firstGrandPrix": 1929,
+      "firstWorldChampionshipGp": 1950,
+      "firstWorldChampionshipGpVerification": "corrected_championship_context_pending_official_check",
+      "altitudeMeters": 47,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "mc-1929",
+      "jolpicaCircuitId": "monaco",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 78,
+        "targetExceedsKm": 260,
+        "calculation": "floor(260 / 3.337) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "portugal",
+      "calendarRound2027": 9,
+      "name": {
+        "en": "Autódromo Internacional do Algarve",
+        "zh": "阿尔加维国际赛道"
+      },
+      "locality": {
+        "en": "Portimão",
+        "zh": "波尔蒂芒"
+      },
+      "country": {
+        "en": "Portugal",
+        "zh": "葡萄牙",
+        "code": "PT"
+      },
+      "location": {
+        "longitude": -8.628,
+        "latitude": 37.232,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Lisbon",
+      "type": "permanent",
+      "lengthKm": 4.653,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 15,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2008,
+      "firstGrandPrix": 2020,
+      "firstWorldChampionshipGp": 2020,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 44,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "pt-2008",
+      "jolpicaCircuitId": "portimao",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 63,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 4.653) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "great-britain",
+      "calendarRound2027": 10,
+      "name": {
+        "en": "Silverstone Circuit",
+        "zh": "银石赛道"
+      },
+      "locality": {
+        "en": "Silverstone",
+        "zh": "银石"
+      },
+      "country": {
+        "en": "United Kingdom",
+        "zh": "英国",
+        "code": "GB"
+      },
+      "location": {
+        "longitude": -1.017,
+        "latitude": 52.072,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/London",
+      "type": "permanent",
+      "lengthKm": 5.891,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 18,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1948,
+      "firstGrandPrix": 1950,
+      "firstWorldChampionshipGp": 1950,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 196,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "gb-1948",
+      "jolpicaCircuitId": "silverstone",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 50,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.891) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "austria",
+      "calendarRound2027": 11,
+      "name": {
+        "en": "Red Bull Ring",
+        "zh": "红牛环赛道"
+      },
+      "locality": {
+        "en": "Spielberg",
+        "zh": "施皮尔贝格"
+      },
+      "country": {
+        "en": "Austria",
+        "zh": "奥地利",
+        "code": "AT"
+      },
+      "location": {
+        "longitude": 14.761,
+        "latitude": 47.223,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Vienna",
+      "type": "permanent",
+      "lengthKm": 4.318,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 10,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1969,
+      "firstGrandPrix": 1970,
+      "firstWorldChampionshipGp": 1970,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 721,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "at-1969",
+      "jolpicaCircuitId": "red_bull_ring",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 68,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 4.318) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "belgium",
+      "calendarRound2027": 12,
+      "name": {
+        "en": "Circuit de Spa-Francorchamps",
+        "zh": "斯帕-弗朗科尔尚赛道"
+      },
+      "locality": {
+        "en": "Spa-Francorchamps",
+        "zh": "斯帕-弗朗科尔尚"
+      },
+      "country": {
+        "en": "Belgium",
+        "zh": "比利时",
+        "code": "BE"
+      },
+      "location": {
+        "longitude": 5.971,
+        "latitude": 50.436,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Brussels",
+      "type": "permanent",
+      "lengthKm": 7.004,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 19,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1925,
+      "firstGrandPrix": 1950,
+      "firstWorldChampionshipGp": 1950,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 413,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "be-1925",
+      "jolpicaCircuitId": "spa",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 42,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 7.004) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "hungary",
+      "calendarRound2027": 13,
+      "name": {
+        "en": "Hungaroring",
+        "zh": "亨格罗宁赛道"
+      },
+      "locality": {
+        "en": "Budapest",
+        "zh": "布达佩斯"
+      },
+      "country": {
+        "en": "Hungary",
+        "zh": "匈牙利",
+        "code": "HU"
+      },
+      "location": {
+        "longitude": 19.25,
+        "latitude": 47.583,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Budapest",
+      "type": "permanent",
+      "lengthKm": 4.381,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 14,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1986,
+      "firstGrandPrix": 1986,
+      "firstWorldChampionshipGp": 1986,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 239,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "hu-1986",
+      "jolpicaCircuitId": "hungaroring",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 67,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 4.381) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "italy",
+      "calendarRound2027": 14,
+      "name": {
+        "en": "Autodromo Nazionale Monza",
+        "zh": "蒙扎国家赛车场"
+      },
+      "locality": {
+        "en": "Monza",
+        "zh": "蒙扎"
+      },
+      "country": {
+        "en": "Italy",
+        "zh": "意大利",
+        "code": "IT"
+      },
+      "location": {
+        "longitude": 9.29,
+        "latitude": 45.621,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Rome",
+      "type": "permanent",
+      "lengthKm": 5.793,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 11,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1922,
+      "firstGrandPrix": 1950,
+      "firstWorldChampionshipGp": 1950,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 142,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "it-1922",
+      "jolpicaCircuitId": "monza",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 51,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.793) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "spain",
+      "calendarRound2027": 15,
+      "name": {
+        "en": "Circuito de Madring",
+        "zh": "马德里 Madring 赛道"
+      },
+      "locality": {
+        "en": "Madrid",
+        "zh": "马德里"
+      },
+      "country": {
+        "en": "Spain",
+        "zh": "西班牙",
+        "code": "ES"
+      },
+      "location": {
+        "longitude": -3.62,
+        "latitude": 40.471,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Madrid",
+      "type": "hybrid",
+      "lengthKm": 5.414,
+      "lengthVerification": "verified_against_f1_circuit_guide",
+      "lengthSourceRefs": [
+        "f1-madring-circuit-guide"
+      ],
+      "turnCount": 22,
+      "turnCountVerification": "verified_against_f1_circuit_guide",
+      "opened": 2026,
+      "firstGrandPrix": 2026,
+      "firstWorldChampionshipGp": 2026,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 646,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "es-2026",
+      "jolpicaCircuitId": "madring",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 54,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.414) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": false,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "azerbaijan",
+      "calendarRound2027": 16,
+      "name": {
+        "en": "Baku City Circuit",
+        "zh": "巴库城市赛道"
+      },
+      "locality": {
+        "en": "Baku",
+        "zh": "巴库"
+      },
+      "country": {
+        "en": "Azerbaijan",
+        "zh": "阿塞拜疆",
+        "code": "AZ"
+      },
+      "location": {
+        "longitude": 49.842,
+        "latitude": 40.369,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Baku",
+      "type": "street",
+      "lengthKm": 6.003,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 20,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2016,
+      "firstGrandPrix": 2016,
+      "firstWorldChampionshipGp": 2016,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": -25,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "az-2016",
+      "jolpicaCircuitId": "baku",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 49,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 6.003) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "turkiye",
+      "calendarRound2027": 17,
+      "name": {
+        "en": "Intercity Istanbul Park",
+        "zh": "伊斯坦布尔公园赛道"
+      },
+      "locality": {
+        "en": "Istanbul",
+        "zh": "伊斯坦布尔"
+      },
+      "country": {
+        "en": "Türkiye",
+        "zh": "土耳其",
+        "code": "TR"
+      },
+      "location": {
+        "longitude": 29.412,
+        "latitude": 40.958,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Europe/Istanbul",
+      "type": "permanent",
+      "lengthKm": 5.338,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 14,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2005,
+      "firstGrandPrix": 2005,
+      "firstWorldChampionshipGp": 2005,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 150,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "tr-2005",
+      "jolpicaCircuitId": "istanbul",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 55,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.338) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "singapore",
+      "calendarRound2027": 18,
+      "name": {
+        "en": "Marina Bay Street Circuit",
+        "zh": "滨海湾街道赛道"
+      },
+      "locality": {
+        "en": "Singapore",
+        "zh": "新加坡"
+      },
+      "country": {
+        "en": "Singapore",
+        "zh": "新加坡",
+        "code": "SG"
+      },
+      "location": {
+        "longitude": 103.859,
+        "latitude": 1.291,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Singapore",
+      "type": "street",
+      "lengthKm": 4.927,
+      "lengthVerification": "verified_against_f1_circuit_guide",
+      "lengthSourceRefs": [
+        "f1-marina-bay-circuit-guide"
+      ],
+      "turnCount": 19,
+      "turnCountVerification": "verified_against_f1_circuit_guide",
+      "opened": 2008,
+      "firstGrandPrix": 2008,
+      "firstWorldChampionshipGp": 2008,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 18,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "sg-2008",
+      "jolpicaCircuitId": "marina_bay",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 59,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 4.927) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": false,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "united-states",
+      "calendarRound2027": 19,
+      "name": {
+        "en": "Circuit of the Americas",
+        "zh": "美洲赛道"
+      },
+      "locality": {
+        "en": "Austin",
+        "zh": "奥斯汀"
+      },
+      "country": {
+        "en": "United States",
+        "zh": "美国",
+        "code": "US"
+      },
+      "location": {
+        "longitude": -97.633,
+        "latitude": 30.135,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "America/Chicago",
+      "type": "permanent",
+      "lengthKm": 5.513,
+      "lengthVerification": "verified_against_f1_circuit_guide",
+      "lengthSourceRefs": [
+        "f1-cota-circuit-guide"
+      ],
+      "turnCount": 20,
+      "turnCountVerification": "verified_against_f1_circuit_guide",
+      "opened": 2012,
+      "firstGrandPrix": 2012,
+      "firstWorldChampionshipGp": 2012,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 130,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "us-2012",
+      "jolpicaCircuitId": "americas",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 53,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.513) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": false,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "mexico",
+      "calendarRound2027": 20,
+      "name": {
+        "en": "Autódromo Hermanos Rodríguez",
+        "zh": "罗德里格斯兄弟赛道"
+      },
+      "locality": {
+        "en": "Mexico City",
+        "zh": "墨西哥城"
+      },
+      "country": {
+        "en": "Mexico",
+        "zh": "墨西哥",
+        "code": "MX"
+      },
+      "location": {
+        "longitude": -99.091,
+        "latitude": 19.402,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "America/Mexico_City",
+      "type": "permanent",
+      "lengthKm": 4.304,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 17,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1962,
+      "firstGrandPrix": 1963,
+      "firstWorldChampionshipGp": 1963,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 2232,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "mx-1962",
+      "jolpicaCircuitId": "rodriguez",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 68,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 4.304) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "sao-paulo",
+      "calendarRound2027": 21,
+      "name": {
+        "en": "Autódromo José Carlos Pace – Interlagos",
+        "zh": "若泽·卡洛斯·帕塞赛道（英特拉格斯）"
+      },
+      "locality": {
+        "en": "São Paulo",
+        "zh": "圣保罗"
+      },
+      "country": {
+        "en": "Brazil",
+        "zh": "巴西",
+        "code": "BR"
+      },
+      "location": {
+        "longitude": -46.698,
+        "latitude": -23.702,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "America/Sao_Paulo",
+      "type": "permanent",
+      "lengthKm": 4.309,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 15,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 1940,
+      "firstGrandPrix": 1973,
+      "firstWorldChampionshipGp": 1973,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 765,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "br-1940",
+      "jolpicaCircuitId": "interlagos",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 68,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 4.309) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "las-vegas",
+      "calendarRound2027": 22,
+      "name": {
+        "en": "Las Vegas Strip Circuit",
+        "zh": "拉斯维加斯大道赛道"
+      },
+      "locality": {
+        "en": "Las Vegas",
+        "zh": "拉斯维加斯"
+      },
+      "country": {
+        "en": "United States",
+        "zh": "美国",
+        "code": "US"
+      },
+      "location": {
+        "longitude": -115.168,
+        "latitude": 36.116,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "America/Los_Angeles",
+      "type": "street",
+      "lengthKm": 6.201,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 17,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2023,
+      "firstGrandPrix": 2023,
+      "firstWorldChampionshipGp": 2023,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 610,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "us-2023",
+      "jolpicaCircuitId": "vegas",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 47,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 6.201) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "qatar",
+      "calendarRound2027": 23,
+      "name": {
+        "en": "Lusail International Circuit",
+        "zh": "卢赛尔国际赛道"
+      },
+      "locality": {
+        "en": "Lusail",
+        "zh": "卢赛尔"
+      },
+      "country": {
+        "en": "Qatar",
+        "zh": "卡塔尔",
+        "code": "QA"
+      },
+      "location": {
+        "longitude": 51.454,
+        "latitude": 25.49,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Qatar",
+      "type": "permanent",
+      "lengthKm": 5.419,
+      "lengthVerification": "verified_against_f1_circuit_guide",
+      "lengthSourceRefs": [
+        "f1-lusail-circuit-guide"
+      ],
+      "turnCount": 16,
+      "turnCountVerification": "verified_against_f1_circuit_guide",
+      "opened": 2004,
+      "firstGrandPrix": 2021,
+      "firstWorldChampionshipGp": 2021,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 5,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "qa-2004",
+      "jolpicaCircuitId": "losail",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 54,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.419) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": false,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    },
+    {
+      "id": "abu-dhabi",
+      "calendarRound2027": 24,
+      "name": {
+        "en": "Yas Marina Circuit",
+        "zh": "亚斯码头赛道"
+      },
+      "locality": {
+        "en": "Abu Dhabi",
+        "zh": "阿布扎比"
+      },
+      "country": {
+        "en": "United Arab Emirates",
+        "zh": "阿拉伯联合酋长国",
+        "code": "AE"
+      },
+      "location": {
+        "longitude": 54.601,
+        "latitude": 24.471,
+        "crs": "EPSG:4326",
+        "sourceRef": "bacinger-f1-locations"
+      },
+      "timeZone": "Asia/Dubai",
+      "type": "permanent",
+      "lengthKm": 5.281,
+      "lengthVerification": "current_layout_value_pending_official_2027_check",
+      "lengthSourceRefs": [
+        "bacinger-f1-circuits"
+      ],
+      "turnCount": 16,
+      "turnCountVerification": "pending_official_2027_verification",
+      "opened": 2009,
+      "firstGrandPrix": 2009,
+      "firstWorldChampionshipGp": 2009,
+      "firstWorldChampionshipGpVerification": "community_value_pending_official_check",
+      "altitudeMeters": 9,
+      "upstreamMetadataVerification": "community_value_pending_official_check",
+      "geoJsonId": "ae-2009",
+      "jolpicaCircuitId": "yas_marina",
+      "geometry": {
+        "path": "data/geo/f1-2027-circuits.geojson",
+        "sourceRef": "bacinger-f1-circuits",
+        "license": "MIT",
+        "currentLayoutVerified": false
+      },
+      "provisionalRaceDistance2027": {
+        "laps": 55,
+        "targetExceedsKm": 290,
+        "calculation": "floor(290 / 5.281) + 1",
+        "status": "derived_provisional_laps_not_official_race_distance",
+        "ruleSourceRef": "fia-2027-sporting-regulations-issue-01"
+      },
+      "quality": {
+        "needsOfficial2027Verification": true,
+        "notes": "Coordinates and geometry are community data; geometry has not been surveyed or validated as the 2027 homologated layout. Session times are TBC. Turn counts and upstream opened/first GP/altitude metadata require per-circuit review unless explicitly marked verified."
+      },
+      "asOf": "2026-12-12"
+    }
+  ]
+}
